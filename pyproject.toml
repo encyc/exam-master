@@ -1,0 +1,19 @@
+[project]
+name = "exam-master"
+version = "0.1.0"
+description = "基于Python的自动阅卷系统，支持屏幕截图、大模型OCR识别和自动评分功能"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pillow>=10.0.0", # 图像处理
+    "pyautogui>=0.9.54", # 屏幕截图
+    "requests>=2.31.0", # HTTP请求
+    "loguru>=0.7.0", # 日志管理
+    "python-dotenv>=1.0.0", # 环境变量管理
+    "openai"
+]
+
+
+[[tool.uv.index]]
+url = "https://mirrors.aliyun.com/pypi/simple/"
+default = true
